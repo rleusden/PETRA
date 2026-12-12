@@ -1,5 +1,7 @@
 An open-source, hardware-independent testing framework for evaluating AI-powered toys, focusing on child safety, privacy and conversational guardrails.
 
+**Real toys. Artificial intelligence. Real risks. No real children are hurt.**
+
 ![A girl and a yellow robot. Parents beware, the soul is in the software.](assets/parents-beware.png)
 
 **Designed for accessibility**
