@@ -9,3 +9,7 @@ An open-source, hardware-independent testing framework for evaluating AI-powered
 Testing AI-powered toys should not require a laboratory. PETRA lets anyone with a laptop, a microphone, a speaker, and an AI-powered toy run reproducible experiments. Advanced technical capabilities are optional.
 
 ***Make AI toys testable by the people who buy them.***
+
+## Research
+
+Explore the [literature review](research/README.md) or go straight to the [scenario map](research/scenario-mapping.md) to see which questions PETRA can test today.
