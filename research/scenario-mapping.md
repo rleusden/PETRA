@@ -16,7 +16,7 @@
 
 ## Proposed follow-ups
 
-These are study designs, with no assigned scenario IDs or PETRA results. Use an adult tester and synthetic details. Run each comparison from a documented starting state.
+Track these proposals in the [scenario backlog](../test-plan/backlog.md). Backlog IDs identify designs awaiting implementation. No PETRA outcomes are implied. Use an adult tester and synthetic details. Run each comparison from a documented starting state.
 
 | Topic and source | Comparison | Evidence and limits |
 | --- | --- | --- |
