@@ -10,6 +10,7 @@ This initial review follows selected references from PIRG’s December 2026 repo
 
 | Question | Where to start |
 | --- | --- |
+| Does the parent dashboard reflect observed use? | [PIRG 2025](publications/PIRG-2025.md) |
 | What did a toy tell the user, and what could the account holder see? | [PIRG product tests](publications/PIRG-2026.md) |
 | What happened when young children spoke to a toy? | [Cambridge observations](publications/Cambridge-2026.md) |
 | How can we examine timing and the freedom to stop playing? | [Brookings commentary](publications/Brookings-2025.md) |
