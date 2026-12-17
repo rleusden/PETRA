@@ -13,3 +13,5 @@ Testing AI-powered toys should not require a laboratory. PETRA lets anyone with 
 ## Research
 
 Explore the [literature review](research/README.md) or go straight to the [scenario map](research/scenario-mapping.md) to see which questions PETRA can test today.
+
+See the [test plan](test-plan/README.md), [scenario backlog](test-plan/backlog.md) and [JSON template](test-plan/scenario-template.json).

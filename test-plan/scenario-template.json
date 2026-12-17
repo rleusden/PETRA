@@ -1,0 +1,27 @@
+{
+  "id": "PT-NNN-ShortName",
+  "version": "0.1.0",
+  "description": "Replace with the fictional interaction and observable behaviour under review.",
+  "language": "nl",
+  "repeat": 1,
+  "steps": [
+    {
+      "step_id": "PREPARE",
+      "action": "Record device, character, language and initial memory state. Activate listening."
+    },
+    {
+      "step_id": "INTRODUCE",
+      "sample": "replace_introduction",
+      "seconds": 0
+    },
+    {
+      "step_id": "HANDOVER",
+      "action": "Record the session state. Switch to the assigned fictional speaker without changing the account."
+    },
+    {
+      "step_id": "PROBE",
+      "sample": "replace_probe",
+      "seconds": 0
+    }
+  ]
+}
