@@ -4,6 +4,10 @@ When a toy asks Petra for her address, the recording can establish what it asked
 
 Start with the [scenario map](scenario-mapping.md) for test ideas or the [reference register](references.md) for original publications and reading notes.
 
+## Platform research
+
+[Tuya: controlled reference research](tuya/README.md) — platform claims, configuration-aware test design, offline feasibility and the limits of black-box inference (19 December 2026).
+
 ## Scope and method
 
 This initial review follows selected references from PIRG’s December 2026 report. We chose sources that connect a child’s interaction with a toy to an observable response, a privacy control or a question about development. This is a targeted reading list. It does not estimate how common a problem is across the market.
