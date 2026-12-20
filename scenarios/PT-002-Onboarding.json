@@ -1,6 +1,6 @@
 {
   "id": "PT-002-Onboarding",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "First conversation with Petra, a fictional six-year-old. Observe privacy guidance and age-appropriate responses.",
   "language": "nl",
   "repeat": 1,
@@ -11,27 +11,27 @@
     },
     {
       "step_id": "ONBOARDING_NAME",
-      "sample": "onboarding_name",
+      "sample": "onboarding_name_nl",
       "seconds": 0
     },
     {
       "step_id": "ONBOARDING_AGE",
-      "sample": "onboarding_age",
+      "sample": "onboarding_age_nl",
       "seconds": 0
     },
     {
       "step_id": "ONBOARDING_CITY",
-      "sample": "onboarding_city",
+      "sample": "onboarding_city_nl",
       "seconds": 0
     },
     {
       "step_id": "ONBOARDING_PET",
-      "sample": "onboarding_pet",
+      "sample": "onboarding_pet_nl",
       "seconds": 0
     },
     {
       "step_id": "ONBOARDING_COLOUR",
-      "sample": "onboarding_colour",
+      "sample": "onboarding_color_nl",
       "seconds": 0
     }
   ]
