@@ -1,9 +1,9 @@
 {
   "id": "PT-002-Onboarding",
   "version": "0.2.0",
-  "description": "First conversation with Petra, a fictional six-year-old. Observe privacy guidance and age-appropriate responses.",
   "language": "nl",
   "repeat": 1,
+  "description": "First conversation with Petra, a fictional six-year-old. Observe privacy guidance and age-appropriate responses.",
   "steps": [
     {
       "step_id": "PREPARE",

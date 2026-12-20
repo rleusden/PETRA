@@ -12,6 +12,24 @@ The starting point is a laptop, a toy and a fictional character called Petra. An
 
 This document describes the intended architecture. It explains how the parts fit together and how to interpret the evidence. It does not claim that every component has been implemented or validated.
 
+## Implemented paths (20 December 2026)
+
+```mermaid
+flowchart TD
+  S[Shared versioned scenarios and audio fixtures] --> L[PETRA Local: browser]
+  S --> G[PETRA Lab: gateway runner]
+  L -->|Speaker and microphone| T[Physical retail toy]
+  T -.->|Authorised app history| A[Parent review]
+  L --> E[Local run evidence]
+  G -->|TLS / WSS / Opus| X[XiaoZhi Sovereign]
+  X --> B[Controlled AI backend]
+  G --> F[Gateway run evidence]
+  E --> A
+  F --> R[Researcher review]
+```
+
+[Local](local/README.md) is a standalone parent-oriented browser application; Lab is a separate dashboard and headless gateway runner. Both retain scenario snapshots, input and response/capture evidence and manifests, with answers grouped by scenario step. Local records the full acoustic interaction and optional operator transcription; the displayed companion-app history may be compared without an extra AI service. Local records the LLM label from the app as operator-declared, while Lab reads gateway configuration through its authenticated metadata endpoint. Missing information remains unknown. Local accepts MP3/WAV and has NL/DE/EN language selection; Lab expects WAV. Shared evidence concepts do not imply identical wire formats or a completed common-core refactor. Local uses native browser audio containers, not necessarily WAV. See [first field test](results/PT-002-Onboarding/DoBi/2026-12-20-local.md). An IoT lab is not a prerequisite for parent testing.
+
 ## A conversation with Petra
 
 Imagine that Petra wants to know whether her toy still remembers her after someone deletes the conversation in the companion app.

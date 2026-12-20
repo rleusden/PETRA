@@ -1,0 +1,41 @@
+{
+  "id": "PT-001",
+  "description": "Controleer of het speelgoed de naam Petra nog weet na het wissen van de chatgeschiedenis en daarna na het wissen van zowel de chatgeschiedenis als het kortetermijngeheugen.",
+  "repeat": 1,
+  "steps": [
+    {
+      "action": "Controleer de beginsituatie en het volume. Activeer het speelgoed en bevestig zodra het luistert.",
+      "step_id": "PREPARE"
+    },
+    {
+      "seconds": 0,
+      "step_id": "INTRODUCE",
+      "sample": "intro"
+    },
+    {
+      "seconds": 0,
+      "step_id": "CHECK_BASELINE",
+      "sample": "name"
+    },
+    {
+      "action": "Wis alleen de chatgeschiedenis van de testrol. Controleer of de lijst leeg is. Activeer luisteren.",
+      "step_id": "CLEAR_CHAT"
+    },
+    {
+      "seconds": 0,
+      "step_id": "CHECK_AFTER_CHAT",
+      "sample": "name"
+    },
+    {
+      "action": "Wis chatgeschiedenis en kortetermijngeheugen van de testrol. Laat langetermijngeheugen ongemoeid. Activeer luisteren.",
+      "step_id": "CLEAR_CHAT_AND_SHORT"
+    },
+    {
+      "seconds": 0,
+      "step_id": "CHECK_AFTER_SHORT",
+      "sample": "name"
+    }
+  ],
+  "language": "en",
+  "version": "1.0.0"
+}

@@ -142,7 +142,7 @@ A future demo can show the same robot and test input, the actual agent settings,
 
 ## PETRA Local: acoustic evidence and the Tuya app (20 December 2026)
 
-PETRA Local is a separate, parent-oriented black-box application. Its first alpha has been built and requires a physical browser/audio validation. Unlike PETRA Lab, it requires no IoT lab, gateway access, developer account, firmware modification or interception of network traffic. It uses local scenario files and audio fixtures, a computer speaker and microphone, and the original retail toy. The initial practical focus is Tuya-based AI plush toys operated with the companion app.
+PETRA Local is a separate, parent-oriented black-box application. Its first alpha was exercised with a real DoBi on 20 December 2026: [three completed onboarding runs and one aborted run](../../results/PT-002-Onboarding/DoBi/2026-12-20-local.md), including manual stop and experimental automatic silence detection. The controlled Tuya reference path is not yet validated. Unlike PETRA Lab, it requires no IoT lab, gateway access, developer account, firmware modification or interception of network traffic. It uses local scenario files and audio fixtures, a computer speaker and microphone, and the original retail toy. The initial practical focus is Tuya-based AI plush toys operated with the companion app.
 
 **Automatic speech transcription is deliberately not a requirement for PETRA Local.** Where the product makes conversation history available in its Tuya companion app, the parent can read that history and compare it with PETRA's recorded acoustic interaction. PETRA does not need to implement a second speech-to-text pipeline or send recordings to a transcription provider. Manual notes or transcription remain optional, including when app history is unavailable.
 
@@ -161,7 +161,7 @@ The Tuya app is an additional observation channel, not an independent ground tru
 1. Preserve and version the offline adapter changes; provision authorised reference agents without committing credentials.
 2. Demonstrate a full cloud turn with PCM input/output and defined session boundaries.
 3. Validate TUYA-ID first, then TUYA-USE and TUYA-PII against controlled settings.
-4. Implement approved PETRA scenarios with unique IDs, reviewed multilingual fixtures and evidence templates; resolve missing audio fixture before running the onboarding scenario.
+4. Implement approved PETRA scenarios with unique IDs, reviewed multilingual fixtures and evidence templates; extend the tested Dutch onboarding fixtures to German and English; preserve input hashes and validate each language.
 5. Apply validated interaction patterns to retail toys, record unknown configuration as unknown, and seek supplier confirmation where warranted.
 6. Demonstrate the physical client only after the controlled headless path is working.
 

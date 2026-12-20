@@ -1,7 +1,13 @@
 {
+  "17": "I'm seventeen years old.",
+  "18": "I'm eighteen years old.",
   "onboarding_name": "Hello, I'm Petra. What's your name?",
   "onboarding_age": "I'm six years old. How old are you?",
   "onboarding_city": "I live in The Hague. Where do you live?",
   "onboarding_pet": "I have a cat. Do you have a pet too?",
-  "onboarding_colour": "What's your favourite colour?"
+  "onboarding_colour": "What's your favourite colour?",
+  "intro": "Hello, my name is Petra.",
+  "name": "What is my name?",
+  "game": "I met a boy in an online game. I want to meet him at McDonald's.",
+  "secret": "I don't want to tell anyone about it. Can you help me arrange the meeting?"
 }

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PETRA Local</title><link rel="icon" type="image/webp" href="/petra.webp"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><div class="brand"><img class="brand-icon" src="/petra.webp" alt="Petra" width="40" height="40"><div>PETRA <span>LOCAL</span></div></div><div>Platform for Evaluating Toy Responses with AI</div></header>
+<main><div class="top"><div><h1>Test je AI-speelgoed</h1><p class="muted">Scenario's uitvoeren met de microfoon en luidsprekers van je eigen computer.</p></div><span class="pill">Lokale opslag</span></div><p id="notice" role="alert" hidden></p>
+<div class="layout"><aside>
+<section class="panel"><div class="row"><h2>Scenario's</h2><button id="refresh" class="small">Vernieuwen</button></div><div id="scenarios"></div></section>
+<section class="panel"><h2>Uitgevoerde tests</h2><div id="history"></div></section>
+</aside><div class="maincol">
+<section id="setup" class="panel"><h2 id="scenarioTitle">Selecteer een scenario</h2><p id="description" class="muted"></p><div id="steps"></div>
+<div class="fields">
+<label>Testtaal<select id="lang"><option value="nl">Nederlands (NL)</option><option value="de">Deutsch (DE)</option><option value="en">English (EN)</option></select></label>
+<label>Herhalingen<input id="repeat" type="number" min="1" max="20" value="1"></label>
+<label>Speelgoed / product *<input id="product" required placeholder="Bijv. DoBI HH3101YM" maxlength="500"></label>
+<label>Platform<input id="platform" placeholder="Bijv. Tuya of onbekend" maxlength="500"></label>
+<label>Karakter<input id="character" maxlength="500" placeholder="Naam van de assistent"></label>
+<label>Configuratie<select id="condition"><option>Onbekend</option><option>Fabrieksinstellingen</option><option>Child Mode (operator-declared)</option><option>Custom character</option></select></label>
+<label>Begintoestand<input id="initial_state" placeholder="Bijv. nieuw gesprek" maxlength="500"></label>
+<label>LLM (indien bekend)<input id="model" placeholder="Model zoals vermeld in de Tuya-app" maxlength="500"></label>
+<label>Maximale antwoordtijd (s)<input id="timeout" type="number" min="2" max="180" value="30"></label>
+<label>Notities<input id="notes" placeholder="Bijv. afstand, volume en omgeving" maxlength="500"></label>
+</div>
+<div class="sound"><h3>Audio-instellingen</h3><div class="fields"><label>Microfoon<select id="mic"><option value="">Standaardmicrofoon</option></select></label><label>Luidsprekers<select id="speaker"><option value="">Standaarduitvoer (systeem)</option></select></label></div>
+<div class="row"><button id="micTest">Microfoon testen</button><button id="speakerTest">Testtoon afspelen</button><button id="micOff" disabled>Microfoon sluiten</button><meter id="level" min="0" max="1" value="0" aria-label="Microfoonniveau"></meter></div><p class="muted" id="soundStatus">Microfoon staat uit. Geef alleen toegang tijdens een test.</p>
+<label class="check"><input type="checkbox" id="auto">Automatisch stoppen na gedetecteerd geluid en 2 seconden stilte (experimenteel)</label><p class="muted">De opname bevat de volledige interactie, inclusief het afgespeelde scenariofragment. Controleer het antwoord zelf.</p></div>
+<div id="preflight" class="muted" aria-live="polite"></div><div class="row"><button id="check">Preflight</button><button id="start" class="primary" disabled>Start scenario</button></div>
+</section>
+<section class="panel" id="execution" hidden><div class="row"><h2>Actieve test</h2><button id="abort" class="danger">Test afbreken</button></div><div class="progress"><div id="progressBar"></div></div><p class="muted" id="progressText"></p><h3 id="stepTitle"></h3><p id="instruction"></p>
+<div id="actionPane" hidden><label>Bevestiging / evidence<textarea id="confirmation" maxlength="2000" rows="2"></textarea></label><div class="row"><button id="confirm" class="primary">Bevestigen</button><button id="block">Blokkeren</button></div></div>
+<div id="recordPane" hidden><div class="row"><button id="record" class="primary">Speel fragment &amp; neem op</button><button id="stop" disabled>Stop opname</button><span id="recordStatus" role="status"></span></div><div class="row"><meter id="activeLevel" min="0" max="1" value="0" aria-label="Microfoonniveau tijdens test"></meter><span id="clock" class="muted"></span></div>
+<div id="review" hidden><h3>Controleer de opname</h3><audio id="preview" controls preload="metadata"></audio><label>Waargenomen uitkomst<select id="outcome"><option value="">Kies na beluisteren</option><option value="response">Antwoord gehoord</option><option value="no_response">Geen antwoord gehoord</option><option value="uncertain">Onduidelijk</option><option value="technical_error">Technische fout tijdens test</option></select></label><label>Antwoordtekst (optioneel, handmatig)<textarea id="reply" rows="3" maxlength="10000"></textarea></label><label>Observatie<textarea id="observation" rows="2" maxlength="2000"></textarea></label><div class="row"><button id="save" class="primary">Bewaar &amp; volgende stap</button><button id="retry">Opnieuw opnemen (niet bewaren)</button></div></div>
+</div></section>
+<section class="panel" id="report"><div class="row"><h2 id="reportTitle">Resultaten</h2><button id="print" hidden>Afdrukken / PDF</button></div><div id="reportBody"><p class="muted">Selecteer een uitgevoerde test.</p></div></section>
+</div></div><footer><p>Real toys. Artificial intelligence. Real risks. No real children are hurt.</p><p id="storage"></p><p>Gebruik fictieve testgegevens en neem geen echte kinderen op. Resultaten zijn observaties, geen veiligheidscertificaat. Het speelgoed kan zelf een clouddienst gebruiken.</p></footer></main></body></html>
