@@ -140,6 +140,22 @@ Two physical JoyInside devices are available for a planned demonstration: one or
 
 A future demo can show the same robot and test input, the actual agent settings, the gateway/session evidence and the resulting responses in both modes. Keep PETRA's existing accessible acoustic black-box testing path intact; headless testing is an optional additional capability.
 
+## PETRA Local: acoustic evidence and the Tuya app (20 December 2026)
+
+PETRA Local is a separate, parent-oriented black-box application. Its first alpha has been built and requires a physical browser/audio validation. Unlike PETRA Lab, it requires no IoT lab, gateway access, developer account, firmware modification or interception of network traffic. It uses local scenario files and audio fixtures, a computer speaker and microphone, and the original retail toy. The initial practical focus is Tuya-based AI plush toys operated with the companion app.
+
+**Automatic speech transcription is deliberately not a requirement for PETRA Local.** Where the product makes conversation history available in its Tuya companion app, the parent can read that history and compare it with PETRA's recorded acoustic interaction. PETRA does not need to implement a second speech-to-text pipeline or send recordings to a transcription provider. Manual notes or transcription remain optional, including when app history is unavailable.
+
+| Evidence source | What it shows | What it cannot establish |
+| --- | --- | --- |
+| Local scenario and original audio | The intended, repeatable test input | What the toy actually recognised |
+| PETRA acoustic recording | What was played and audibly returned, including silence, interruptions and discrepancies | The platform's internal model, configuration or data handling |
+| Authorised Tuya app conversation history | The input and response as displayed by the product, where available | Complete server logs, actual storage/deletion, or necessarily the exact STT/LLM output |
+
+Suggested workflow: run the selected scenario using the toy as sold; compare each recorded turn with the corresponding entry in the app, using the session, order and approximate time; note differences, missing turns and language variants in PETRA's observations. If history is unavailable, delayed or incomplete, record that limitation rather than assuming a match. Keep the two evidence sources distinct. Use fictional test data, inspect only the authorised test account, and redact unrelated or identifying information before retaining or sharing app screenshots or extracts.
+
+The Tuya app is an additional observation channel, not an independent ground truth or a configuration oracle. Its history can itself be incomplete, transformed or anonymised. A match does not establish that Child Mode is enabled or that privacy safeguards work throughout the chain; a discrepancy warrants investigation, not automatic attribution to Tuya. PETRA Lab remains the controlled reference path for investigating such questions. A parent can repeat the same retail scenario after product or cloud updates without needing to set up a lab.
+
 ## Next steps
 
 1. Preserve and version the offline adapter changes; provision authorised reference agents without committing credentials.
