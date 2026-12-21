@@ -403,6 +403,8 @@ def handler(lab):
                 )
                 url = urlsplit(self.path)
                 q = dict((k, v[0]) for k, v in parse_qs(url.query).items())
+                if url.path == "/petra.webp":
+                    return self.reply((HERE / "web" / "petra.webp").read_bytes(), "image/webp")
                 if url.path in ("/", "/app.js", "/style.css"):
                     f = url.path[1:] or "index.html"
                     return self.reply(

@@ -28,6 +28,11 @@ header {
   color: white;
   padding: 16px 5%;
 }
+header img {
+  vertical-align: middle;
+  border-radius: 50%;
+  margin-right: 8px;
+}
 header b {
   font-size: 23px;
   letter-spacing: 1px;
