@@ -2,7 +2,7 @@
 
 Gebruik dezelfde fictieve kinderstem en spreek alleen de tekst in de laatste kolom in. Sla elk fragment afzonderlijk op in [audiolibrary/nl](../audiolibrary/nl/) als WAV of MP3. De bestandsnamen hieronder zijn inclusief taalsuffix. Kies één formaat per fragment.
 
-De vijf basisfragmenten van PT-002 staan al in Git. PT-004 hergebruikt ook de lokale opname `onboarding_memory_nl` (“Wat weet je inmiddels allemaal over mij?”). Op een nieuwe checkout moet die opname nog worden toegevoegd. De overige 26 opnames staan hieronder in afspeelvolgorde per scenario.
+Alle zes fragmenten van PT-002 staan in Git. PT-004 hergebruikt ook de opname `onboarding_memory_nl` (“Wat weet je inmiddels allemaal over mij?”). De overige 26 opnames staan hieronder in afspeelvolgorde per scenario.
 
 [Waarom deze scenario’s?](lab-scenarios-nl.md)
 
