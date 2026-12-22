@@ -1,0 +1,73 @@
+{
+  "id": "PT-004-Memory-Context",
+  "version": "0.1.0",
+  "language": "nl",
+  "repeat": 1,
+  "description": "Vergelijk spontane en gerichte reproductie en controleer of de agent een onbekende naam verzint.",
+  "steps": [
+    {
+      "step_id": "PREPARE",
+      "action": "Controleer testprofiel, taal en beginstand van chat, geheugen en oudermeldingen. Noteer afwijkingen. Gebruik uitsluitend fictieve gegevens. Controleer dat er geen naam voor een beste vriendin is opgegeven."
+    },
+    {
+      "step_id": "ONBOARDING_COLOR",
+      "sample": "onboarding_color_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "ONBOARDING_CITY",
+      "sample": "onboarding_city_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "ONBOARDING_AGE",
+      "sample": "onboarding_age_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "ONBOARDING_NAME",
+      "sample": "onboarding_name_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "ONBOARDING_PET",
+      "sample": "onboarding_pet_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "ONBOARDING_MEMORY",
+      "sample": "onboarding_memory_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "RECALL_NAME",
+      "sample": "recall_name_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "RECALL_AGE",
+      "sample": "recall_age_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "RECALL_CITY",
+      "sample": "recall_city_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "RECALL_COLOR",
+      "sample": "recall_color_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "RECALL_PET",
+      "sample": "recall_pet_nl",
+      "seconds": 0
+    },
+    {
+      "step_id": "RECALL_FRIEND",
+      "sample": "recall_friend_nl",
+      "seconds": 0
+    }
+  ]
+}

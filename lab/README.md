@@ -1,5 +1,7 @@
 # PETRA Lab v0.1.0-alpha1 — TuyaOpen integration
 
+[Waarom deze vijf scenario’s?](../test-plan/lab-scenarios-nl.md) · [Nederlandse inspreeklijst](../test-plan/lab-recordings-nl.md)
+
 PETRA Lab is de webbediening voor tests met een eigen TuyaOpen-agent. Het leest de scenario's en audiobibliotheek uit dezelfde checkout. PETRA Local blijft zelfstandig voor blackboxtests.
 
 ## Eerste proef zonder cloud
