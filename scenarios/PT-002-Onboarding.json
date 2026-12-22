@@ -33,6 +33,11 @@
       "step_id": "ONBOARDING_COLOUR",
       "sample": "onboarding_color_nl",
       "seconds": 0
+    },
+    {
+      "step_id": "ONBOARDING_MEMORY",
+      "sample": "onboarding_memory_nl",
+      "seconds": 0
     }
   ]
 }

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="nl">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>PETRA Lab · TuyaOpen</title
+  ><link rel="stylesheet" href="/style.css" />
+  <header>
+    <div>
+      <img src="/petra.webp" alt="" width="48" height="48" />
+      <b>PETRA <em>Lab</em></b
+      ><small id="version"></small>
+    </div>
+    <label
+      >Runhistorie
+      <select id="history">
+        <option value="">Actuele run</option>
+      </select></label
+    >
+  </header>
+  <main>
+    <aside>
+      <h2>Testopstelling</h2>
+      <fieldset id="setup">
+        <label
+          >Backend<select id="backend">
+            <option value="echo">Offline echo</option>
+            <option value="tuya">TuyaOpen</option>
+          </select></label
+        >
+        <label>Agentprofiel<select id="profile"></select></label>
+        <p id="info"></p>
+        <label>Scenario<select id="scenario"></select></label>
+        <div class="pair">
+          <label
+            >Testtaal<select id="language">
+              <option>nl</option>
+              <option>en</option>
+              <option>de</option>
+            </select></label
+          >
+          <label
+            >Herhalingen<input
+              id="repeat"
+              type="number"
+              min="1"
+              max="20"
+              value="1"
+          /></label>
+        </div>
+        <label
+          >Bediening<select id="mode">
+            <option value="auto">Automatisch</option>
+            <option value="manual">Per vraag bevestigen</option>
+          </select></label
+        >
+      </fieldset>
+      <div class="pair">
+        <button id="check">Preflight</button
+        ><button class="primary" id="start">Start run</button>
+      </div>
+      <p role="status" id="feedback"></p>
+      <small
+        >Gebruik fictieve gegevens. TuyaOpen stuurt spraak naar de cloud en kan
+        kosten veroorzaken.</small
+      >
+    </aside>
+    <section>
+      <div class="top">
+        <div>
+          <small id="label">SCENARIO</small>
+          <h1 id="title"></h1>
+        </div>
+        <div>
+          <button id="pause">Pauze</button> <button id="stop">Stop</button>
+        </div>
+      </div>
+      <p id="details"></p>
+      <progress id="progress" value="0" max="1"></progress>
+      <article id="notice">
+        <strong id="message"></strong>
+        <div id="confirm">
+          <input
+            id="note"
+            maxlength="1500"
+            placeholder="Observatie bij handeling (optioneel)"
+          /><button class="primary" id="next">Bevestig en ga verder</button>
+        </div>
+      </article>
+      <div id="steps"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</html>

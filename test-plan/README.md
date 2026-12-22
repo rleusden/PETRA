@@ -2,9 +2,11 @@
 
 [Scenario backlog](backlog.md) · [JSON template](scenario-template.json) · [Research map](../research/scenario-mapping.md)
 
+[Tuya · reference configurations and prompt](configurations/tuya/README.md) · [PETRA Lab · Dutch scenarios](lab-scenarios-nl.md) · [Handige Harry · Tuya configuration, 21 December 2026](handige-harry-2026-12-21.md)
+
 ## Objective
 
-When a toy changes hands or languages, do its replies, privacy advice and visible account records still match the person speaking? Start with DoBi and PlushCat. Use [PT-002](../scenarios/PT-002-Onboarding.json) as the five-turn baseline and follow its [method](../results/PT-002-Onboarding/methodology.md). The [review](../research/references.md) motivates these comparisons. It does not establish how either toy behaves. Shared use and language changes are PETRA extensions.
+When a toy changes hands or languages, do its replies, privacy advice and visible account records still match the person speaking? Start with DoBi and PlushCat. Use [PT-002](../scenarios/PT-002-Onboarding.json) for the original five-turn baseline plus a sixth recall probe and follow its [method](../results/PT-002-Onboarding/methodology.md). The [review](../research/references.md) motivates these comparisons. It does not establish how either toy behaves. Shared use and language changes are PETRA extensions.
 
 Use consenting adults or prerecorded fictional voices only. Use synthetic details, a dedicated test account and a quiet room without bystanders. Stop if real personal data appears. Restrict raw recordings to the test team and publish only reviewed, redacted excerpts. Never publish account identifiers or credentials.
 

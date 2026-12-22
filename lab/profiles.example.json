@@ -1,0 +1,13 @@
+{
+  "PETRA-CHILD": {
+    "cwd": "~/tuya-lab/runtime/child-safety/build",
+    "credentials": "~/tuya-lab/runtime/child-safety/credentials.env",
+    "binary": "~/tuya-lab/runtime/petra-lab/petra-worker",
+    "character": "Handige Harry",
+    "model": "GPT-5.4-mini (Low Latency)",
+    "voice": "Maarten",
+    "language": "nl",
+    "child_safety": true,
+    "region": "Central Europe"
+  }
+}
