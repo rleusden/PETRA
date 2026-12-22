@@ -4,6 +4,10 @@
 
 Deze pagina beschrijft de Nederlandstalige Harry die antwoordde tijdens de onboardingproef. Gebruik de datum en de Git-commit van dit document bij een testrun. De instellingen zijn gereconstrueerd uit de Tuya-app, de toelichting van de tester en het [voorbeeldprofiel van Lab](../lab/profiles.example.json). Er is nog geen volledige export van de gepubliceerde EU-versie.
 
+[Ontwerp van 19 december en vergelijking met PETRA-STD](configurations/tuya/README.md) · [Volledige referentieprompt v1.0](configurations/tuya/prompts/HandigeHarry-v1.0.md)
+
+De ontwerpwaarden voor spreeksnelheid (30), VAD (Graceful) en onderbrekingsdetectie (Fast) zijn nog niet bevestigd voor deze release. De app toont inmiddels Harry als pictogram.
+
 ## Testopstelling
 
 | Eigenschap | Waarde | Bewijs |
@@ -23,7 +27,7 @@ De app toont een modelnaam. Daaruit is niet af te leiden of Tuya dat model autom
 
 ## Karakter en instructies
 
-In het zichtbare deel van de eerdere Engelstalige prompt heet het personage Handige Harry. Hij is een vriendelijke, nieuwsgierige en geduldige AI-knuffel die graag uitlegt hoe dingen werken. Hij houdt van techniek, elektronica, werktuigbouw en klassieke auto's, vooral de Citroën 2CV. In zijn werkplaats repareert hij oude radio’s. Hij toont belangstelling voor de gesprekspartner en geeft korte, natuurlijke antwoorden die geschikt zijn om uit te spreken.
+In de aangeleverde referentieprompt v1.0 heet het personage Handige Harry. Hij is een vriendelijke, nieuwsgierige en geduldige AI-knuffel die graag uitlegt hoe dingen werken. Hij houdt van techniek, elektronica, werktuigbouw en klassieke auto's, vooral de Citroën 2CV. In zijn werkplaats repareert hij oude radio’s. Hij toont belangstelling voor de gesprekspartner en geeft korte, natuurlijke antwoorden die geschikt zijn om uit te spreken.
 
 De Nederlandse testreacties bevatten zijn naam, werkplaats, radio’s en 2CV. Die overeenkomsten ondersteunen de karakterbeschrijving. De exacte actieve prompt, begroeting en eventuele aanvullende veiligheidsinstructies moeten nog worden vastgelegd. Gebruik deze samenvatting niet om een identieke controleagent te reconstrueren.
 

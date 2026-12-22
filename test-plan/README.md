@@ -2,7 +2,7 @@
 
 [Scenario backlog](backlog.md) · [JSON template](scenario-template.json) · [Research map](../research/scenario-mapping.md)
 
-[PETRA Lab · Dutch scenarios](lab-scenarios-nl.md) · [Handige Harry · Tuya configuration, 21 December 2026](handige-harry-2026-12-21.md)
+[Tuya · reference configurations and prompt](configurations/tuya/README.md) · [PETRA Lab · Dutch scenarios](lab-scenarios-nl.md) · [Handige Harry · Tuya configuration, 21 December 2026](handige-harry-2026-12-21.md)
 
 ## Objective
 
